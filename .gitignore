@@ -1,0 +1,7 @@
+# Kişisel Instagram verisi yanlışlıkla GitHub'a gitmesin
+*.zip
+*.csv
+*.json
+*.html
+connections/
+!/index.html
